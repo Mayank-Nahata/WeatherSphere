@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherSphere | Live Weather</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="logo">
+                <span class="logo-icon">☀</span>
+                <h1>WeatherSphere</h1>
+            </div>
+
+            <p class="header-tagline">
+                Your world, your weather.
+            </p>
+
+        </header>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <section class="welcome-section">
+
+                <p class="eyebrow">LIVE WEATHER EXPERIENCE</p>
+
+                <h2>Explore the weather<br>around the world.</h2>
+
+                <p class="welcome-description">
+                    Search for any city and discover its current
+                    weather conditions and forecast.
+                </p>
+
+            </section>
+
+
+            <!-- City Search -->
+            <section class="search-section">
+
+                <form id="searchForm">
+
+                    <div class="search-box">
+
+                        <span class="search-icon">⌕</span>
+
+                        <input
+                            type="text"
+                            id="cityInput"
+                            placeholder="Enter a city name..."
+                            autocomplete="off"
+                            required
+                        >
+
+                        <button type="submit" id="searchButton">
+                            Search
+                        </button>
+
+                    </div>
+
+                </form>
+                    <!-- Temperature Unit Switch -->
+                <div class="temperature-switch">
+                    <button id="celsiusButton" class="active">°C</button>
+                    <button id="fahrenheitButton">°F</button>
+                </div>
+            </section>
+
+            <!-- Saved Cities & Recent Searches -->
+            <section class="city-tools" id="cityTools">
+
+                <div class="city-tools-section">
+
+                    <h2>⭐ Saved Cities</h2>
+
+                    <div id="savedCities" class="city-list">
+                        <p class="city-empty">No saved cities yet.</p>
+                    </div>
+
+                </div>
+
+                <div class="city-tools-section">
+
+                    <h2>🕘 Recent Searches</h2>
+
+                    <div id="recentCities" class="city-list">
+                        <p class="city-empty">No recent searches yet.</p>
+                    </div>
+
+                </div>
+
+            </section>
+            <!-- Weather Display -->
+            <section class="weather-section" id="weatherSection">
+
+                <div class="empty-state">
+
+                    <div class="weather-icon">🌤️</div>
+
+                    <h3>Your weather journey starts here</h3>
+
+                    <p>
+                        Search for a city to get its real-time
+                        weather information.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <p>
+                WeatherSphere &copy; 2026
+                <span> | </span>
+                Powered by real weather data
+            </p>
+
+        </footer>
+
+    </div>
+
+
+        <!-- External Chart.js Library -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+        <!-- Our Main JavaScript Application -->
+        <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
